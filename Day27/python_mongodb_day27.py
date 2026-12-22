@@ -10,7 +10,7 @@ from flask import Flask
 # 1. CONNECTING TO MONGODB CLUSTER
 # ==========================================
 # Install first: pip install pymongo dnspython
-MONGODB_URI = "mongodb+srv://asabeneh:your_password_goes_here@30daysofpython-twxkr.mongodb.net/test?retryWrites=true&w=majority"
+MONGODB_URI = "URL_TO_YOUR_MONGODB_CLUSTER"  # Replace with your MongoDB URI
 client = pymongo.MongoClient(MONGODB_URI)
 print("Default Databases:", client.list_database_names())
 
