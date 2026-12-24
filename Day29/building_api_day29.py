@@ -11,7 +11,7 @@ import os
 app = Flask(__name__)
 
 # MongoDB Connection
-MONGODB_URI = "mongodb+srv://asabeneh:your_password@30daysofpython-twxkr.mongodb.net/test?retryWrites=true&w=majority"
+MONGODB_URI = "Your MongoDB Atlas Connection String Here"
 client = pymongo.MongoClient(MONGODB_URI)
 db = client["thirty_days_of_python"]
 
