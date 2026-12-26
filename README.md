@@ -1,102 +1,145 @@
-# 🐍 Python Learning Journey
+# 🐍 30 Days of Python
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Language-Python-blue?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Learning-In%20Progress-orange?style=for-the-badge" alt="Learning" />
-</p>
+A structured, hands-on Python learning journey covering fundamental concepts to advanced topics, including data analysis, web scraping, API development, and MongoDB integration.
 
-## 📖 About This Repository
+This repository documents my daily Python learning progress through practical examples, exercises, and hands-on coding.
 
-Welcome to my **Python Learning Repository**! 🚀
+## 📚 Learning Roadmap
 
-This repository contains my Python learning journey, practice codes, examples, exercises, and small projects. I'm exploring Python step by step to strengthen my programming fundamentals and develop problem-solving skills.
-
----
-
-## 📚 Topics Covered
-
-- [x] Python Introduction & Setup
-- [x] Print Statement & Comments
-- [x] Variables & Data Types
-- [x] Type Casting
-- [x] Input & Output
-- [x] Operators
-  - Arithmetic Operators
-  - Comparison Operators
-  - Logical Operators
-  - Assignment Operators
-  - Bitwise Operators
-  - Identity Operators
-  - Membership Operators
-- [ ] Conditional Statements (if, elif, else)
-- [ ] Loops (for & while)
-- [ ] Strings & String Methods
-- [ ] Lists
-- [ ] Tuples
-- [ ] Sets
-- [ ] Dictionaries
-- [ ] Functions
-- [ ] Recursion
-- [ ] Object-Oriented Programming (OOP)
-- [ ] Exception Handling
-- [ ] File Handling
-- [ ] Modules & Packages
-- [ ] Python Projects
-
----
+| Day | Topic                          |
+| --- | ------------------------------ |
+| 01  | Introduction to Python         |
+| 02  | Variables & Built-in Functions |
+| 03  | Operators                      |
+| 04  | Strings                        |
+| 05  | Lists                          |
+| 06  | Tuples                         |
+| 07  | Sets                           |
+| 08  | Dictionaries                   |
+| 09  | Conditionals                   |
+| 10  | Loops                          |
+| 11  | Functions                      |
+| 12  | Modules                        |
+| 13  | List Comprehension             |
+| 14  | Higher-Order Functions         |
+| 15  | Python Type Errors             |
+| 16  | Python Date & Time             |
+| 17  | Exception Handling             |
+| 18  | Regular Expressions            |
+| 19  | File Handling                  |
+| 20  | Python Package Manager         |
+| 21  | Classes & Objects              |
+| 22  | Web Scraping                   |
+| 23  | Virtual Environment            |
+| 24  | Statistics                     |
+| 25  | Pandas                         |
+| 26  | Python Web                     |
+| 27  | Python with MongoDB            |
+| 28  | API                            |
+| 29  | Building APIs                  |
+| 30  | Conclusions                    |
 
 ## 📂 Repository Structure
 
 ```text
-Python-Learning/
+30-Days-of-Python/
 │
-├── 01_Introduction/
-├── 02_Variables_DataTypes/
-├── 03_Input_Output/
-├── 04_Operators/
-├── 05_Conditional_Statements/
-├── 06_Loops/
-├── 07_Strings/
-├── 08_Lists/
-├── 09_Tuples/
-├── 10_Sets/
-├── 11_Dictionaries/
-├── 12_Functions/
-├── 13_OOP/
-├── 14_Exception_Handling/
-├── 15_File_Handling/
-├── 16_Modules/
-├── 17_Projects/
-│
-└── README.md
+├── 01_Day_Introduction/
+├── 02_Day_Variables_builtin_functions/
+├── 03_Day_Operators/
+├── 04_Day_Strings/
+├── 05_Day_Lists/
+├── 06_Day_Tuples/
+├── 07_Day_Sets/
+├── 08_Day_Dictionaries/
+├── 09_Day_Conditionals/
+├── 10_Day_Loops/
+├── 11_Day_Functions/
+├── 12_Day_Modules/
+├── 13_Day_List_comprehension/
+├── 14_Day_Higher_order_functions/
+├── 15_Day_Python_type_errors/
+├── 16_Day_Python_date_time/
+├── 17_Day_Exception_handling/
+├── 18_Day_Regular_expressions/
+├── 19_Day_File_handling/
+├── 20_Day_Python_package_manager/
+├── 21_Day_Classes_and_objects/
+├── 22_Day_Web_scraping/
+├── 23_Day_Virtual_environment/
+├── 24_Day_Statistics/
+├── 25_Day_Pandas/
+├── 26_Day_Python_web/
+├── 27_Day_Python_with_mongodb/
+├── 28_Day_API/
+├── 29_Day_Building_API/
+└── 30_Day_Conclusions/
 ```
 
----
-
-## 💻 Technologies & Tools
+## 🛠️ Technologies & Tools
 
 - **Language:** Python
-- **Editor:** VS Code
+- **IDE/Editor:** VS Code / Jupyter Notebook
+- **Database:** MongoDB
+- **Libraries:** Pandas and other Python libraries
 - **Version Control:** Git & GitHub
 
+## 🚀 Getting Started
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/FrontFury/py-learn.git
+```
+
+### 2. Navigate to the Project Directory
+
+```bash
+cd 30-Days-of-Python
+```
+
+### 3. Run Python Files
+
+```bash
+python filename.py
+```
+
+## 🎯 Learning Objectives
+
+- Understand Python fundamentals and programming concepts.
+- Develop problem-solving and logical thinking skills.
+- Work with Python data structures and built-in functions.
+- Understand object-oriented programming.
+- Explore web scraping and data analysis.
+- Connect Python applications with MongoDB.
+- Understand APIs and learn to build them.
+- Gain practical experience through hands-on coding.
+
+## 📈 Progress Tracker
+
+- [x] Days 01–10: Python Fundamentals
+- [x] Days 11–20: Functions, Modules & Advanced Concepts
+- [x] Days 21–23: OOP, Web Scraping & Virtual Environments
+- [x] Days 24–27: Statistics, Pandas, Web & MongoDB
+- [x] Days 28–30: APIs, API Development & Conclusions
+
+*Progress indicators can be updated as the learning journey continues.*
+
+## 💡 Learning Philosophy
+
+> Consistency is more important than perfection. Every line of code is a step toward becoming a better developer.
+
+This repository is a reflection of my learning journey, practical experiments, and continuous improvement in Python programming.
+
+## 👨‍💻 Author
+
+**Estiak Ahamed Tasin**
+
+- GitHub: [@FrontFury](https://github.com/FrontFury)
+- Portfolio: [tasin07.vercel.app](https://tasin07.vercel.app)
+
 ---
 
-## 🎯 Learning Goals
+⭐ If you find this repository helpful, feel free to explore and learn along with me!
 
-- Build a strong foundation in Python programming.
-- Improve logical thinking and problem-solving skills.
-- Understand Python's core concepts.
-- Explore automation, backend development, and AI.
-- Build real-world projects using Python.
-
----
-
-## 📈 Progress
-
-This repository will be continuously updated as I learn new concepts, solve problems, and build projects.
-
----
-
-<p align="center">
-  <b>Learning every day. Coding every day. Growing every day. 🐍</b>
-</p>
+**Happy Coding! 🐍**
